@@ -1,0 +1,23 @@
+//hear i use regex for searching the data from the array of objects
+//and also highlight the searched part in the result
+//i use .replace() method for highlighting the searched part
+//i also add some transition effects in css for better ui experience
+//data.js
+//this is the data file which contain array of objects
+//const Data=[
+  {"brand":"Toyota","model":"Corolla","manufacture_date":"2019-05-20"},
+  {"brand":"Honda","model":"CR-V","manufacture_date":"2020-11-11"},
+  {"brand":"Ford","model":"Escape","manufacture_date":"2021-08-30"},
+  {"brand":"Chevrolet","model":"Equinox","manufacture_date":"2018-03-22"},
+  {"brand":"Nissan","model":"Rogue","manufacture_date":"2019-12-05"},
+  {"brand":"Hyundai","model":"Tucson","manufacture_date":"2021-07-19"},
+  {"brand":"Kia","model":"Sportage","manufacture_date":"2020-04-15"},
+  {"brand":"Mazda","model":"CX-5","manufacture_date":"2019-09-27"},
+  {"brand":"Subaru","model":"Forester","manufacture_date":"2018-06-14"},
+  {"brand":"Volkswagen","model":"Tiguan","manufacture_date":"2021-02-03"}
+//];
+//i create an element using document.createElement() method
+//and append that element to the ul using appendChild() method
+//i also clear the previous suggestions by setting innerHTML to an empty string
+//i also learn how to select children of an element using .children property suggestionsList[0].children
+//i

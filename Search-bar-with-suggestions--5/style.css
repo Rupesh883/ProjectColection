@@ -1,0 +1,112 @@
+body{
+    background-image: url(sddefault.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    padding: 0; 
+    overflow-y: auto;
+}
+
+.body{
+    width: 100%;
+    height: 100vh;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+.search-container{
+    width: 300px;
+    margin: 50px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    backdrop-filter: blur(5px);
+    padding: 10px;
+    position: relative;
+}
+li:hover{
+    
+    transform: translateY(-10px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.suggestions{
+    width: 300px;  
+    padding:  0px 5px 5px 5px;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+
+}
+li{
+    position: relative; 
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    color: rgb(21, 17, 17);
+}
+
+ span{
+width: 100%;
+position: relative;
+}
+span::after{
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(75, 75, 75);
+     transition: 0.3s all ease-in-out;
+
+}
+span:hover::after{
+    content: '';
+    width: 100%;
+   
+}
+
+input{
+    width: 100%;
+    padding: 5px;
+    font-size: 1.5rem;
+    
+}
+input::placeholder{
+    color: gray;
+}
+input:focus{
+    border: none;
+    outline: none;
+}
+
+.highlight{
+    background-color: yellow;
+}
+
+.heading{
+    backdrop-filter: blur(5px);
+    user-select: none;
+    cursor: pointer;
+      transition: all 0.3s ease-in-out;
+}
+.heading:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  
+     transform: scale3d(1.1, 1.1, 1.1);
+
+
+}

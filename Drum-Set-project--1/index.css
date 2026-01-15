@@ -1,0 +1,53 @@
+.text{
+    color: #333;
+    font-size: 40px;
+    position: relative;
+     user-select: none;
+  
+}
+body{
+
+background-image: url(https://bachconsort.org/wp-content/uploads/2024/07/Banner-Washington-Bach-Consort-Performing-Live-24.jpg);
+ background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.text::after{
+    content: " ";
+    width: 0%;
+    height: 3px;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    background-color: #333;
+    transition: all ease 0.4s;
+}
+.text:hover::after{
+
+    width: 100%;
+    
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color:#333;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+.active{
+    border: 4px solid orange;
+    background-color: #595151;
+    scale: 1.1;
+    transition: all ease-in-out;
+   
+}

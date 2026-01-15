@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="index.css">
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+ <div class=" bg-transparent flex justify-center items-center "> <h1 class="text">Click on the keys to play sounds</h1></div>
+  <div class=" h-screen w-full flex justify-center items-center bg-transparent gap-4 flex-wrap">
+    <div onclick="playAudio('A.mp3', this)" class="box">A</div>
+    <div onclick="playAudio('S.mp3', this)" class="box">S</div>
+    <div onclick="playAudio('D.mp3', this)" class="box">D</div>
+    <div onclick="playAudio('F.mp3', this)" class="box">F</div>
+    <div onclick="playAudio('G.mp3', this)" class="box">G</div>
+    <div onclick="playAudio('H.mp3', this)" class="box">H</div>
+    <div onclick="playAudio('J.mp3', this)" class="box">J</div>
+    <div onclick="playAudio('K.mp3', this)" class="box">K</div>
+    <audio id="sound" src="" loop ></audio>
+  </div>
+       <script src="JavaScript.js"></script>
+</body>
+
+</html>

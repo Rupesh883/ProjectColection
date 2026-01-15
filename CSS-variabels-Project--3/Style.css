@@ -1,0 +1,42 @@
+ body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(istockphoto-1399246824-612x612.jpg);
+    background-size: cover;
+ }
+      
+ .flex{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+     font-size: 30px;
+ }
+ .black{
+    color: white;
+ }
+:root{
+    --bgcolour: #4CAF50;
+    --blur: 0px;
+    --bagelpadding:10px
+}
+.textcol{
+    color: var(--bgcolour);
+}
+.maincontainer{
+ width: 500px;
+ height: 400px;
+ background-color: var(--bgcolour);
+ padding: var(--bagelpadding);
+
+}
+.image{
+ width: 100%;
+ height: 100%;
+    object-fit: cover;
+    filter: blur(var(--blur));
+    
+}

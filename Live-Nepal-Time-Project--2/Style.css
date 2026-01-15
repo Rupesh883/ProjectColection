@@ -1,0 +1,77 @@
+.bg{
+    background-image: url("Screenshot\ from\ 2026-01-04\ 18-13-53.png");
+    background-size: cover;
+  width: 280px;
+  height: 280px;
+}
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    user-select: none;
+
+}
+h1::after{
+    content: '';
+    display: block;
+    position: absolute;
+    width: 0;
+    height: 4px;
+    background: gray;
+    margin-left: 0px;
+    margin-top: 10px;
+    border-radius: 2px;
+    margin-left: auto;
+    margin-right: auto;
+}
+h1:hover::after{
+    background: gray;
+    width: 40%;
+    transition: 0.5s;
+}
+.hours{
+ 
+
+  width: 40px;
+  height: 180px;
+  background: black;
+  clip-path: path('M 20 0 L 40 20 L 30 20 L 30 180 L 10 180 L 10 20 L 0 20 Z');
+
+
+}
+.hour-hand{
+  width: 20px;
+  height: 100px;
+  background: black;
+  clip-path: path('  M 10 0 L 20 10 L 14 10 L 14 100 L 6 100 L 6 10 L 0 10 Z');  
+}
+.min-hand{
+  width: 14px;
+  height: 100px;
+  background: black;
+  clip-path: path(' M 7 0 L 14 7 L 10 7 L 10 100 L 4 100 L 4 7 L 0 7 Z');  
+}
+.second-hand{
+  width: 8px;
+  height: 100px;
+  background: red;
+  clip-path: path(' M 4 0 L 8 4 L 6 4 L 6 100 L 2 100 L 2 4 L 0 4 Z');  
+}
+.clock{
+  width: 200px;
+    height: 200px;
+  
+
+}
+.flag{
+  position: absolute;
+  width: 30px;
+  margin-left: 12px;
+}
+body{
+  background-image: url("https://c.files.bbci.co.uk/978b/live/e03f3780-d95d-11ef-bc01-8f2c83dad217.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+}
+img{
+  user-select: none;
+}

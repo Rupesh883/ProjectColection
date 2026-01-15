@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}   
+*{
+  
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.container {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+  height: 100vh;
+  background-color: blue;
+  flex-direction: row;
+  flex: 1;
+  overflow-y:hidden ;
+}
+
+.container div{
+     background-color: #111;
+  height: 100%;
+  width: auto;
+  box-sizing: border-box;
+  border: 2px solid #fff;
+  color: yellow;
+  display: flex;
+  flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ font-size: 1rem;
+ position: relative;
+ cursor: pointer;
+ flex: 1;
+
+
+}
+
+.box1{
+  background-image: url(Aurora_borealis_over_Eielson_Air_Force_Base\,_Alaska.jpg);
+  background-size: cover;
+
+}
+.box2{
+  background-image: url(on-the-shore-borrowdale-and-derwent-water-1518851.jpg);
+  background-size: cover;
+
+}
+.box3{
+  background-image: url(pexels-fotios-photos-1048283.jpg);
+  background-size: cover;
+ 
+}
+.box4{
+  background-image: url(pexels-sevenstormphotography-833413.jpg);
+  background-size: cover;
+
+}
+.box5{
+  background-image: url(pexels-souvenirpixels-417074.jpg);
+  background-size: cover;
+
+}
+.box6{
+  background-image: url(hiker-waterfall-nature_s.avif);
+  background-size: cover;
+
+}
+
+.box.active{
+  flex:5;
+ transition: flex 0.5s ease-in-out;
+ font-size: 2rem;
+}
+
+.uptext{
+   transform: translateY(-500px);
+  top: 20px;
+  font-size: 1.2rem;
+}
+.downtext{
+ transform: translateY(500px);
+  bottom: 20px;
+  font-size: 2.2rem;
+}
+
+.activeuptext{
+    transform: translateY(0px);
+    transition: transform 0.2s ease-in-out 0.3s;
+    font-size:3rem;
+}
+.activedowntext{
+    transform: translateY(0px);
+   font-size: 3rem;
+}
