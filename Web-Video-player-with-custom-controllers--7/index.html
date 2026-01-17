@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Document</title>
+</head>
+<body>
+ <div class="main-Container">
+      <div class="videoContainer">
+         <video class="videoPlayer" poster="Screenshot from 2026-01-16 15-41-03.png" src="Dhanda Nyoliwala - Russian Bandana (Music Video) _ Deepesh Goyal _ VYRL Haryanvi.mp4"  loop  >
+         your Browser Is not Suports this content Plese try with other browser
+         </video>
+        <div class="playpouse">
+        </div>
+   <div class="controlers"> 
+       <div class=" progressBarCover">
+        <span class="progressBar1"></span>
+       </div>
+        <div class="secondControlers gap-2">
+           <div class=" flex justify-center items-center flex-row w-full gap-1 bg-white rounded-full h-fit px-2 py-0">
+            <button class="btn1 play"><i class="fa-solid fa-play"></i> </button>
+            <input type="range" id="progressBar" value="0" min="0" max="100" class="progressBar w-full"/>
+           </div>
+ 
+            <div class="  flex justify-center items-center flex-row w-40 gap-1  rounded-full bg-white px-1">
+            <i class="fa-solid fa-volume-high fullsound w-7"></i>
+        
+            <i class="fa-solid fa-volume-xmark mute force-hide w-7 "></i>
+            <input type="range" value="1" min="0" max="1" step="0.1" class=" w-30 sound">
+            </div>
+    
+          <div class=" dropDownContainer cursor-pointer relativ w-15 bg-red-300 group curdor-pointer text-blue  flex justify-center items-center flex-row p-1">
+        <div id="dropdownMenu"  class="hidden group-hover:flex flex-row  mt-0 z-50  absolute w-40 h-10 bg-white border rounded-lg shadow justify-center items-center">
+                <div class=" px-1 py-2 hover:bg-gray-100 cursor-pointer" onclick="selectValue('0.5')">0.5</div>
+                <div class=" px-1 py-2 hover:bg-gray-100 cursor-pointer " onclick="selectValue('1')">1</div>
+                <div class=" px-1 py-2 hover:bg-gray-100 cursor-pointer" onclick="selectValue('1.5')">1.5</div>
+                <div class=" px-1 py-2 hover:bg-gray-100 cursor-pointer" onclick="selectValue('2')">2</div>
+                <div class=" px-1 py-2 hover:bg-gray-100 cursor-pointer" onclick="selectValue('2.5')">2.5</div>
+                <div class=" px-1 py-2 hover:bg-gray-100 cursor-pointer" onclick="selectValue('3')">3</div>
+        </div> 
+             <span id="selectedText">1</span>
+             <i class="fa-solid fa-angles-up group"></i>
+         </div>
+  
+      </div>
+    </div>
+       </div>
+       </div>
+ </div>
+  <script src="script.js"> 
+  </script>  
+ </body>
+ </html>

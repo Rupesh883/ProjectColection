@@ -1,0 +1,12 @@
+
+ Play          = `video.play()`                                 = Starts the video                               |
+ Pause         = `video.pause()`                                = Pauses the video                               |
+ Volume        = `video.volume`                                 = 0 to 1                                         |
+ Mute          = `video.muted`                                  = true/false                                     |
+ Current Time  = `video.currentTime`                            = In seconds                                     |
+ Duration      = `video.duration`                               = Total video length in seconds                  |
+ Playback Rate = `video.playbackRate`                           = 1 = normal, 0.5 = half speed, 2 = double speed |
+ Fullscreen    = `video.requestFullscreen()`                    = Makes video fullscreen                         |
+ Events        = `onplay`, `onpause`, `onended`, `ontimeupdate` = React to video changes                         |
+
+hear i make my own video controlls with defrint type of video events nad more 
