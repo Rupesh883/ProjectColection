@@ -1,0 +1,280 @@
+*{
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.main-container{
+width: 100vw;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: white;
+}
+.playerCard{
+    width: 350px;
+    height: 500px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
+    /* overflow: hidden; */
+    position: relative;
+    padding: 15px 15px;
+  
+}
+.musicimage{
+    width: 100%;
+    height: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.roundimage{
+    width:200px;
+    height:200px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-image: url(brain-music-health-memory.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.musicControls{
+    width: 100%;
+    background-color: white;
+    display: flex ;
+    flex-direction: column;
+}
+.progress-bar{
+    width: 100%;
+    border-radius: 5px;
+    height: 6px;
+    background-color:black;
+    display: flex;
+    cursor: pointer;
+}
+.progress{
+ border-radius:5px ;
+ background-color: rgba(239, 49, 15, 0.882);
+ transition: all 0.7s ease-in;
+ position: relative;
+}
+.progress::after{
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: tomato;
+    border-radius: 50%;
+    right: -3px;
+    top:-4px;
+}
+
+.btncontrols{
+    padding-top: 20px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 10px;
+  
+}
+.btncontrols div {
+    font-size:15px;
+    cursor: pointer;
+}
+.btncontrols div {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    backdrop-filter: blur(10px);
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;  display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1px;
+}
+.cardHearder{
+    width: 100%;
+    height:30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-color: white;
+    gap: 100px;
+}
+.cardHearder i{
+    cursor: pointer;
+}
+.porgress-bar-container{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+.timer-con{
+    display: flex;
+    width: 100%;
+    height: 40px;
+    background-color: white;
+    box-sizing: border-box;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: end;
+}
+.timer-con h4{
+   margin: 10px 0px;
+}
+.text{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    flex-direction: column;
+    background-color: white;
+}
+.playlistCard{
+    width: 390px;
+    height: 500px;
+    background-color: rgb(205, 60, 60);
+    border-radius: 10px;
+    overflow-x: hidden;
+    position: absolute;
+    overflow-y: auto;
+    padding-top: 15px ;
+    padding-right: 10px;
+    padding-left: 10px;
+    bottom: -50px;
+    left: 0%;
+    z-index: 70;
+    background-image: url(hand-1850120_1920__b873924b15.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease-in, transform 0.7s ease-in;
+}
+.showplaylistCard {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.playlist{
+    width: 97%;
+    height: 20%;
+    margin-bottom: 10px;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+    border: 1px solid white;
+    display: flex;
+    padding: 5px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    margin-right: 20px;
+   
+}
+.imagediv{
+width: 100%;
+height: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 0px;
+shape-outside: circle();
+
+}
+.image{
+ width: 80px;
+ height: 80px;
+border-radius: 50%;
+background-color: blue;
+background-image: url(brain-music-health-memory.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+object-fit: cover;
+shape-outside: circle();
+}
+.titeldiv{
+ width: 100%;
+ height: 100%;
+ background-color: transparent;
+ color: white;
+ display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+ 
+
+}
+.titeldiv div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.playdeletediv{
+    width:fit-content;
+    padding: 0px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+}
+.playdeletediv button{
+    width: 100%;
+    padding: 5px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid white;
+    gap: 5px;
+    background-color: transparent;
+    border-radius: 10px;
+
+
+}
+.titel{
+    font-size: 17px;
+    flex-wrap: wrap;
+}
+.titel:hover{
+    text-decoration: underline;
+}
+.subtitel{
+ font-size: 15px;
+}
+.duration{
+    font-size: 13px;
+}
+
+.hoveroption{
+    position: absolute;
+    margin-top: 30%;
+    margin-right: -79%;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+}
+.hoveroptionactiv{
+       visibility: visible;
+    opacity: 1; 
+}
+

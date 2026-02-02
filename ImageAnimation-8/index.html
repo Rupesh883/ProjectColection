@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <title>PassWordGeneratior</title>
+  </head>
+  <body>
+    <div class="msg"><i class="fa-solid fa-clipboard-check"></i>
+       Copyed!</div>
+    <div class="w-screen h-screen flex justify-center items-center flex-col">
+      <h1 class="titel">Generate Secure Password</h1>
+      <div class="card h-50">
+        <div
+          class=" inputwraper flex justify-center items-center flex-row p-4 border text-black w-90 border-gray-300"
+        >
+          <input
+            type="text"
+            placeholder="q866'D1s>TCOki3!fh5.:r5AA[6^"
+            class="w-full p-1 text-2xl passWord"
+          />
+          <div class="flex justify-center items-center flex-rew gap-3">
+            <i class="fa-solid fa-rotate text-2xl cursor-pointer Generate"></i>
+            <button
+              class=" copy bg-blue-300 cursor-pointer text-black p-3 rounded-2xl"
+            >
+              CopyPassword
+            </button>
+          </div>
+        </div>
+        <div class="flex justify-center items-center gap-3  px-3 background">
+          <div class="w-full h-1.5  bg-red-300">
+            <div class="bg-orange-500 w-40 h-full rounded-2xl securevalue"></div>
+          </div>
+          <span class="rating flex flex-row gap-2">Avrage</span>
+        </div>
+        <!-- passWord Details -->
+        <div class="px-3 flex pt-5 bg-blue-300 flex-col h-56 gap-6 background">
+          <div class="flex flex-row justify-beetwin gap-6">
+            <h1 class="flex-none text-lg">PassWord Length: <span class="displayLangth">18</span></h1>
+            <input type="range" name="length" id="" class="length w-full bg-black" value="8" max="30" min="4" />
+          </div>
+          <div class="flex flex-row justify-center items-center gap-5">
+            <h1 class="text-lg flex-none">Characters Used</h1>
+            <div class=" flex flex-rows gap-3 w-full text-lg  justify-center">
+            <input type="checkbox" name="upercase" id="" class="w-5 upercase" value="yes"/>
+            <label for="upercase">Upercase</label>
+            <input type="checkbox" name="lowercase" id="" class="w-5 lowercase" value="yes"/>
+            <label for="lowercase">Lowercase</label>
+            <input type="checkbox" name="number" id="" class="w-5 number" value="yes"/>
+            <label for="number">Number</label>
+            <input type="checkbox" name="symbole" id="" class="w-5 symbole" value="yes"/>
+            <label for="symbole">Symbole</label>
+            </div>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

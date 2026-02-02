@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&family=Sue+Ellen+Francisco&display=swap" rel="stylesheet">  
+    <link rel="stylesheet" href="style.css">
+    <title>musicPlayer</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="playerCard">
+            <div class="playlistCard">
+                
+            </div>
+            <div class="cardHearder">
+             <i class="fa-solid fa-chevron-down list"></i>
+             <h4>Now Playing</h1>
+             <i class="fa-solid fa-ellipsis more"></i>
+               <div class="bg-white shadow-sm rounded-md px-4 py-2 flex flex-col gap-4 hoveroption">
+                  <button class="text-sm text-sky-600 cursor-pointer hover:border-b-2 info ">Info</button>
+                  <button class="text-sm text-rose-600 cursor-pointer hover:border-b-2 delete">Delete</button>
+                </div>
+            </div>
+            <div class="musicimage slide-box active ">
+                <div class="roundimage">
+                
+                </div> 
+            </div>
+            <div class="text active slide-box" data-index="0">
+             <span class="text1">6 Short - NEFFEX</span>
+             <span class="text2">NEFFEX</span>
+            </div>
+            <div class="musicControls">
+               <div class="porgress-bar-container">
+                
+                 <div  class="progress-bar">
+                    <div class="progress"></div>
+                 </div>
+                  <div class="timer-con">
+                    <h4 class="curentTime">00:00</h4>
+                    <h4 class="songduration">00:00</h4>
+                 </div>
+                  
+                 <div class="btncontrols">
+                    <div class="loopbtn">
+                       <i class="fa-solid fa-repeat "></i>
+                    </div>
+                    <div class="backbtn">
+                        <i class="fa-solid fa-backward-step "></i>
+                    </div>
+                    <div class="playclick">
+                        <i class="fa-solid fa-play playbtn"></i>
+                    </div>
+                    <div class="nextbtn">
+                        <i class="fa-solid fa-forward-step "></i>
+                    </div>
+                    <div class="shufflebtn">
+                        <i class="fa-solid fa-shuffle "></i>
+                    </div>
+                 </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="script.js">
+</script>
+</body>
+</html>
